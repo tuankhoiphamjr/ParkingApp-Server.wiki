@@ -13,3 +13,18 @@
 ** "Get Number User Statistical By Month":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L122
 ** "Get Number Booking Statistical By Date":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L142
 ** "Get Number Evaluate Statistical By Date":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L167
+* "Monitor Parking API":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/master/server/controllers/monitorParking.controller.js
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
+** "addMonitorParking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/269e5f3e6210ade2cf0e735b4d329eb6b6b3f757/server/controllers/monitorParking.controller.js#L5
