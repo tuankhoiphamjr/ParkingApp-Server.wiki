@@ -7,9 +7,9 @@
 ** "List Out Parking Need To Be Verified":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L7
 ** "Verify Parking By Admin":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L18
 ** "Get Number Of User And Owner":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L46
-** "Get number of parking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L66
-** "Get number of evaluating":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L85
-** "decline Parking By Admin":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L103
-** "get Number User Statistical By Month":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L122
-** "getNumberBookingStatisticalByDate":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L142
-** "getNumberEvaluateStatisticalByDate":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L167
+** "Get Number Of Parking":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L66
+** "Get Number Of Evaluating":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L85
+** "Decline Parking By Admin":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L103
+** "Get Number User Statistical By Month":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L122
+** "Get Number Booking Statistical By Date":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L142
+** "Get Number Evaluate Statistical By Date":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L167
