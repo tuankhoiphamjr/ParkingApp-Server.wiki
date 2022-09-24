@@ -3,7 +3,7 @@
 ** "Get Vehicle Info":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/vehicle.controller.js#L3
 ** "Update Vehicle Info":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/master/server/controllers/vehicle.controller.js#L43
 ** "Delete Vehicle Info":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/vehicle.controller.js#L72
-* "API for Admin":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/master/server/routes/adminParking.routes.js
+* "Admin API":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/master/server/routes/adminParking.routes.js
 ** "List Out Parking Need To Be Verified":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L7
 ** "Verify Parking By Admin":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L18
 ** "Get Number Of User And Owner":https://github.com/tuankhoiphamjr/ParkingApp-Server/blob/100bb5720e926c413c280b7637624b2d61c4c34d/server/controllers/adminParking.controller.js#L46
